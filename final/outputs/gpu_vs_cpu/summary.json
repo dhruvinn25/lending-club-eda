@@ -1,0 +1,69 @@
+{
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "cudf": "26.06.00",
+    "gpu": "Tesla T4",
+    "cpu_count": 2,
+    "dry_run": false
+  },
+  "data": {
+    "path": "/content/drive/MyDrive/lending-club/accepted_2007_to_2018Q4.csv",
+    "rows": 2260701,
+    "columns": 151,
+    "cpu_s": 111.010538543,
+    "gpu_s": 8.388902366000025
+  },
+  "load_speedup": 13.2,
+  "eda_steps": 25,
+  "eda_total_cpu_s": 25.56,
+  "eda_total_gpu_warm_s": 1.8,
+  "eda_total_gpu_cold_s": 6.0,
+  "median_step_speedup_warm": 20.1,
+  "best_step": "Mark real loans (drop 33 summary lines)",
+  "best_speedup": 157.0,
+  "steps_slower_on_gpu": [],
+  "all_results_match": false,
+  "scaling": [
+    {
+      "share": 0.125,
+      "rows": 168163,
+      "cpu_s": 0.4314453639999556,
+      "gpu_s": 0.08736117499995544
+    },
+    {
+      "share": 0.25,
+      "rows": 336327,
+      "cpu_s": 0.7337226000000783,
+      "gpu_s": 0.10942132499997115
+    },
+    {
+      "share": 0.5,
+      "rows": 672655,
+      "cpu_s": 1.4809436709999773,
+      "gpu_s": 0.13222759699999642
+    },
+    {
+      "share": 1.0,
+      "rows": 1345310,
+      "cpu_s": 3.497760300999971,
+      "gpu_s": 0.16979404799997155
+    }
+  ],
+  "zero_code_change": {
+    "columns_read": 12,
+    "plain_pandas": {
+      "load_s": 33.906,
+      "eda_s": 3.297,
+      "total_s": 37.203,
+      "rows": 2260668
+    },
+    "cudf_pandas": {
+      "load_s": 31.047,
+      "eda_s": 4.872,
+      "total_s": 35.919,
+      "rows": 2260668
+    }
+  }
+}
