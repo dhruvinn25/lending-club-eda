@@ -1,0 +1,322 @@
+[
+  {
+    "name": "conservative",
+    "fold": 1,
+    "status": "complete",
+    "native_log": "logs/conservative_fold_1.log",
+    "fit_seconds": 3.4258844729999964,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.9036250320000363,
+    "n_iter": [
+      127
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:15.517] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "middle",
+    "fold": 1,
+    "status": "complete",
+    "native_log": "logs/middle_fold_1.log",
+    "fit_seconds": 0.22001505200000793,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.027728680999985045,
+    "n_iter": [
+      41
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "high_recall",
+    "fold": 1,
+    "status": "complete",
+    "native_log": "logs/high_recall_fold_1.log",
+    "fit_seconds": 1.0424182609999662,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.02863708500001394,
+    "n_iter": [
+      133
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:18.707] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "conservative",
+    "fold": 2,
+    "status": "complete",
+    "native_log": "logs/conservative_fold_2.log",
+    "fit_seconds": 1.0096467669999356,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.02815442600001461,
+    "n_iter": [
+      128
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:27.631] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "middle",
+    "fold": 2,
+    "status": "complete",
+    "native_log": "logs/middle_fold_2.log",
+    "fit_seconds": 0.19267618699996092,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.02820835199997873,
+    "n_iter": [
+      31
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "high_recall",
+    "fold": 2,
+    "status": "complete",
+    "native_log": "logs/high_recall_fold_2.log",
+    "fit_seconds": 1.7534172099999523,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.028105397999979687,
+    "n_iter": [
+      195
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:30.615] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "conservative",
+    "fold": 3,
+    "status": "complete",
+    "native_log": "logs/conservative_fold_3.log",
+    "fit_seconds": 1.1575077659999806,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.028609013999925992,
+    "n_iter": [
+      127
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:40.656] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "middle",
+    "fold": 3,
+    "status": "complete",
+    "native_log": "logs/middle_fold_3.log",
+    "fit_seconds": 0.2259910980000086,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.0282996019999473,
+    "n_iter": [
+      43
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "high_recall",
+    "fold": 3,
+    "status": "complete",
+    "native_log": "logs/high_recall_fold_3.log",
+    "fit_seconds": 1.3296297939999704,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.028317009999909715,
+    "n_iter": [
+      151
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:43.240] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "conservative",
+    "fold": 4,
+    "status": "complete",
+    "native_log": "logs/conservative_fold_4.log",
+    "fit_seconds": 2.2916072509999594,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.02861747600002218,
+    "n_iter": [
+      188
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:55.660] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "middle",
+    "fold": 4,
+    "status": "complete",
+    "native_log": "logs/middle_fold_4.log",
+    "fit_seconds": 0.19383146799998485,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.028697770999997374,
+    "n_iter": [
+      30
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "high_recall",
+    "fold": 4,
+    "status": "complete",
+    "native_log": "logs/high_recall_fold_4.log",
+    "fit_seconds": 1.0208385590000262,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.029182328000047164,
+    "n_iter": [
+      135
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:05:57.905] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "conservative",
+    "fold": 5,
+    "status": "complete",
+    "native_log": "logs/conservative_fold_5.log",
+    "fit_seconds": 0.987194264999971,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.029844036999975287,
+    "n_iter": [
+      135
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:06:10.681] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "middle",
+    "fold": 5,
+    "status": "complete",
+    "native_log": "logs/middle_fold_5.log",
+    "fit_seconds": 0.19872608700006822,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.027946864999876198,
+    "n_iter": [
+      33
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  },
+  {
+    "name": "high_recall",
+    "fold": 5,
+    "status": "complete",
+    "native_log": "logs/high_recall_fold_5.log",
+    "fit_seconds": 0.9776839589999327,
+    "classes_order": [
+      0,
+      1
+    ],
+    "predict_seconds": 0.028969740999855276,
+    "n_iter": [
+      144
+    ],
+    "iteration_limit_reached": false,
+    "zero_coefficients": 0,
+    "warnings": [],
+    "native_optimizer_attention_lines": [
+      "[2026-11-27 03:06:13.019] [CUML] [warning] L-BFGS line search failed (code 3); stopping at the last valid step"
+    ],
+    "convergence_verdict": "not certified; inspect n_iter, warnings and native log"
+  }
+]

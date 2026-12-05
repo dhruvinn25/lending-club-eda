@@ -1,0 +1,246 @@
+{
+  "development_rows": 621020,
+  "test_rows": 155256,
+  "test_charged_off_rate": 0.1515,
+  "cpu_vs_gpu_fold1": [
+    {
+      "model": "Conservative",
+      "spearman": 0.9999,
+      "median_abs_diff": 0.0003,
+      "AUC_cpu": 0.6895,
+      "AUC_gpu": 0.6895
+    },
+    {
+      "model": "Middle ground",
+      "spearman": 0.9987,
+      "median_abs_diff": 0.0044,
+      "AUC_cpu": 0.6891,
+      "AUC_gpu": 0.6893
+    },
+    {
+      "model": "High recall",
+      "spearman": 0.9999,
+      "median_abs_diff": 0.0005,
+      "AUC_cpu": 0.6895,
+      "AUC_gpu": 0.6895
+    }
+  ],
+  "test_results": {
+    "Conservative": {
+      "cut-off": 0.7,
+      "test_AUC": 0.6866,
+      "cv_AUC": 0.6887,
+      "test_avg_precision": 0.2745,
+      "rejected_%": 7.9127,
+      "recall_%": 17.9577,
+      "specificity_%": 93.8809,
+      "precision_%": 34.3834,
+      "accuracy_%": 82.3781,
+      "loss_per_app": 737.9023,
+      "loss_per_app_2.5to1": 832.9883,
+      "tp": 4224,
+      "fp": 8061,
+      "fn": 19298,
+      "tn": 123673,
+      "cv_recall_%": 17.6101,
+      "cv_specificity_%": 93.9704,
+      "cv_loss_per_app": 738.7821,
+      "fit_seconds": 30.5
+    },
+    "Middle ground": {
+      "cut-off": 0.6,
+      "test_AUC": 0.686,
+      "cv_AUC": 0.6884,
+      "test_avg_precision": 0.274,
+      "rejected_%": 21.6797,
+      "recall_%": 40.5705,
+      "specificity_%": 81.6934,
+      "precision_%": 28.352,
+      "accuracy_%": 75.4631,
+      "loss_per_app": 804.9046,
+      "loss_per_app_2.5to1": 873.7827,
+      "tp": 9543,
+      "fp": 24116,
+      "fn": 13979,
+      "tn": 107618,
+      "cv_recall_%": 40.4026,
+      "cv_specificity_%": 81.8147,
+      "cv_loss_per_app": 803.8091,
+      "fit_seconds": 4.0
+    },
+    "High recall": {
+      "cut-off": 0.4,
+      "test_AUC": 0.6866,
+      "cv_AUC": 0.6887,
+      "test_avg_precision": 0.2745,
+      "rejected_%": 63.8011,
+      "recall_%": 83.3603,
+      "specificity_%": 39.6913,
+      "precision_%": 19.7951,
+      "accuracy_%": 46.3074,
+      "loss_per_app": 1300.8088,
+      "loss_per_app_2.5to1": 1320.094,
+      "tp": 19608,
+      "fp": 79447,
+      "fn": 3914,
+      "tn": 52287,
+      "cv_recall_%": 83.948,
+      "cv_specificity_%": 39.7721,
+      "cv_loss_per_app": 1294.8022,
+      "fit_seconds": 34.1
+    }
+  },
+  "approve_everyone_loss_per_app": 754.06,
+  "approve_everyone_loss_per_app_2.5to1": 869.96,
+  "permutation_importance_top10": [
+    {
+      "feature": "fico_avg",
+      "auc_drop": 0.0202
+    },
+    {
+      "feature": "loan_amnt",
+      "auc_drop": 0.0186
+    },
+    {
+      "feature": "acc_open_past_24mths",
+      "auc_drop": 0.016
+    },
+    {
+      "feature": "term",
+      "auc_drop": 0.0154
+    },
+    {
+      "feature": "annual_inc_combined",
+      "auc_drop": 0.0153
+    },
+    {
+      "feature": "dti_combined",
+      "auc_drop": 0.0088
+    },
+    {
+      "feature": "purpose",
+      "auc_drop": 0.0071
+    },
+    {
+      "feature": "percent_bc_gt_75",
+      "auc_drop": 0.0071
+    },
+    {
+      "feature": "mo_sin_old_rev_tl_op",
+      "auc_drop": 0.0057
+    },
+    {
+      "feature": "addr_state",
+      "auc_drop": 0.0054
+    }
+  ],
+  "pca_components_kept": 40,
+  "odds_ratio_per_sd_top": {
+    "fico_avg": 0.771,
+    "loan_amnt": 1.264,
+    "acc_open_past_24mths": 1.219,
+    "term": 1.223,
+    "annual_inc_combined": 0.802,
+    "dti_combined": 1.158,
+    "percent_bc_gt_75": 1.151,
+    "mo_sin_old_rev_tl_op": 0.875
+  },
+  "test_score_rank_correlation_with_conservative": {
+    "middle": 0.9968,
+    "high_recall": 1.0
+  },
+  "explained_applicants": {
+    "Approved: low-risk applicant": {
+      "score": 0.155,
+      "outcome": "repaid",
+      "top": {
+        "fico_avg": -0.911,
+        "purpose": 0.36,
+        "loan_amnt": -0.31,
+        "annual_inc_combined": -0.31,
+        "bc_util": 0.231,
+        "percent_bc_gt_75": -0.197,
+        "dti_combined": -0.178,
+        "revol_util": -0.131
+      }
+    },
+    "Rejected: high-risk applicant": {
+      "score": 0.764,
+      "outcome": "repaid",
+      "top": {
+        "inq_last_6mths": 0.459,
+        "fico_avg": 0.254,
+        "addr_state": 0.166,
+        "annual_inc_combined": 0.128,
+        "home_ownership": 0.109,
+        "purpose": 0.107,
+        "acc_open_past_24mths": -0.093,
+        "total_bc_limit": 0.074
+      }
+    }
+  },
+  "benchmark": {
+    "LendingClub sub-grade": {
+      "test_AUC": 0.672,
+      "test_avg_precision": 0.2489
+    },
+    "LendingClub interest rate": {
+      "test_AUC": 0.6665,
+      "test_avg_precision": 0.2488
+    },
+    "Our model (borrower data only)": {
+      "test_AUC": 0.6866,
+      "test_avg_precision": 0.2745
+    },
+    "Our model + sub-grade and rate": {
+      "test_AUC": 0.6971,
+      "test_avg_precision": 0.2841
+    }
+  },
+  "within_grade_auc": {
+    "A": {
+      "loans": 33286,
+      "charged_off_%": 5.513,
+      "AUC_within_grade": 0.645
+    },
+    "B": {
+      "loans": 50376,
+      "charged_off_%": 11.474,
+      "AUC_within_grade": 0.611
+    },
+    "C": {
+      "loans": 41153,
+      "charged_off_%": 18.677,
+      "AUC_within_grade": 0.601
+    },
+    "D": {
+      "loans": 20102,
+      "charged_off_%": 24.401,
+      "AUC_within_grade": 0.598
+    },
+    "E": {
+      "loans": 7512,
+      "charged_off_%": 30.777,
+      "AUC_within_grade": 0.604
+    },
+    "F": {
+      "loans": 2349,
+      "charged_off_%": 34.185,
+      "AUC_within_grade": 0.613
+    },
+    "G": {
+      "loans": 478,
+      "charged_off_%": 42.05,
+      "AUC_within_grade": 0.541
+    }
+  },
+  "dashboard_export": {
+    "rows": 155256,
+    "base_logit": -0.17826
+  },
+  "costs": {
+    "missed_default": 4977.14,
+    "rejected_good": 2296.85,
+    "frozen_cutoff": 0.7
+  }
+}

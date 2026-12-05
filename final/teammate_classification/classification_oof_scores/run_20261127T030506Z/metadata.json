@@ -1,0 +1,383 @@
+{
+  "status": "complete",
+  "run_id": "20261127T030506Z_2d889fed",
+  "created_utc": "2026-11-27T03:05:06.414763+00:00",
+  "source_facts": {
+    "input_filename": "loans_model.parquet",
+    "input_sha256": "161cfeeab8db7c1c6b790874ec776266936ce4ff2153f1f31bdc1baab2af35a2",
+    "rows": 776276,
+    "columns": [
+      "loan_amnt",
+      "term",
+      "home_ownership",
+      "verification_status",
+      "purpose",
+      "addr_state",
+      "delinq_2yrs",
+      "inq_last_6mths",
+      "pub_rec",
+      "revol_bal",
+      "revol_util",
+      "total_acc",
+      "initial_list_status",
+      "tot_coll_amt",
+      "total_rev_hi_lim",
+      "acc_open_past_24mths",
+      "avg_cur_bal",
+      "bc_open_to_buy",
+      "bc_util",
+      "mo_sin_old_il_acct",
+      "mo_sin_old_rev_tl_op",
+      "mo_sin_rcnt_rev_tl_op",
+      "mo_sin_rcnt_tl",
+      "mort_acc",
+      "mths_since_recent_bc",
+      "mths_since_recent_inq",
+      "num_accts_ever_120_pd",
+      "num_actv_bc_tl",
+      "num_bc_sats",
+      "num_bc_tl",
+      "num_il_tl",
+      "num_op_rev_tl",
+      "num_rev_accts",
+      "num_rev_tl_bal_gt_0",
+      "num_sats",
+      "num_tl_90g_dpd_24m",
+      "num_tl_op_past_12m",
+      "pct_tl_nvr_dlq",
+      "percent_bc_gt_75",
+      "pub_rec_bankruptcies",
+      "tax_liens",
+      "tot_hi_cred_lim",
+      "total_bal_ex_mort",
+      "total_bc_limit",
+      "total_il_high_credit_limit",
+      "charged_off",
+      "annual_inc_combined",
+      "dti_combined",
+      "bureau_not_collected",
+      "emp_length_not_provided",
+      "emp_length_years",
+      "credit_history_years",
+      "fico_avg"
+    ],
+    "original_notebook_sha256": "4345dfe8cae73fd24d11ae2c8d99aed32c9fe632541667eedba0ea8d156670c9",
+    "original_csv_sha256": "0f595db89fa88a9e8c1a429d5bc5b881939c83fd919e31cf071a025ad8d05295",
+    "configs": [
+      {
+        "name": "conservative",
+        "C": 1.0,
+        "tol": 1e-06,
+        "threshold": 0.7,
+        "penalty": "l2",
+        "class_weight": "balanced",
+        "pca_variance": 0.99,
+        "grid_csv_zero_based_row": 117
+      },
+      {
+        "name": "middle",
+        "C": 0.1,
+        "tol": 0.001,
+        "threshold": 0.6,
+        "penalty": "l2",
+        "class_weight": "balanced",
+        "pca_variance": 0.99,
+        "grid_csv_zero_based_row": 1997
+      },
+      {
+        "name": "high_recall",
+        "C": 10.0,
+        "tol": 1e-06,
+        "threshold": 0.4,
+        "penalty": "l2",
+        "class_weight": "balanced",
+        "pca_variance": 0.99,
+        "grid_csv_zero_based_row": 2520
+      }
+    ],
+    "provenance": "Source setup copied verbatim; not upgrading or altering the original proven cuML 26.10 installation recipe."
+  },
+  "input_actual_sha256": "161cfeeab8db7c1c6b790874ec776266936ce4ff2153f1f31bdc1baab2af35a2",
+  "training_count": 621020,
+  "holdout_count": 155256,
+  "training_order_model_positions_sha256": "728c5a2077429f472ab9126bf3cfdfd852e1872e720fddc3a60f66c2f7efcd7c",
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": "charged_off",
+    "folds": 5,
+    "shuffle": true,
+    "fold_random_state": 42
+  },
+  "fold_info": [
+    {
+      "fold": 1,
+      "fit_n": 496816,
+      "validation_n": 124204,
+      "fit_class_counts_0_1": [
+        421545,
+        75271
+      ],
+      "validation_class_counts_0_1": [
+        105387,
+        18817
+      ],
+      "fit_training_order_sha256": "8666f20c3b65c0c3f317f9431d1b9f20a09c01c814fb001e736253d7ac50df46",
+      "validation_training_order_sha256": "834a1da5e8373fb98203096d06f083ee730924de08c6f0afd908d6c3a66d6127"
+    },
+    {
+      "fold": 2,
+      "fit_n": 496816,
+      "validation_n": 124204,
+      "fit_class_counts_0_1": [
+        421545,
+        75271
+      ],
+      "validation_class_counts_0_1": [
+        105387,
+        18817
+      ],
+      "fit_training_order_sha256": "447fea13dbb5b866179205d2cba627a91c609a9dc5d0aefbc233a13fada424c7",
+      "validation_training_order_sha256": "abeabfc3260178d51b59af092c8e8883a5472490c38e7dfed5028ac37177c974"
+    },
+    {
+      "fold": 3,
+      "fit_n": 496816,
+      "validation_n": 124204,
+      "fit_class_counts_0_1": [
+        421546,
+        75270
+      ],
+      "validation_class_counts_0_1": [
+        105386,
+        18818
+      ],
+      "fit_training_order_sha256": "30915e330c2e4429c3306ef78c04545e43d36bc36f6d5e7199130361500d4f1f",
+      "validation_training_order_sha256": "00294a1a65ce0b7c444b6811bbc9fff4f2163c9e3a26b6e2af15209a6e83bb05"
+    },
+    {
+      "fold": 4,
+      "fit_n": 496816,
+      "validation_n": 124204,
+      "fit_class_counts_0_1": [
+        421546,
+        75270
+      ],
+      "validation_class_counts_0_1": [
+        105386,
+        18818
+      ],
+      "fit_training_order_sha256": "38a484712f1df274927cfa8454fb0b53144865c392d654f9d1bb991556cb91d6",
+      "validation_training_order_sha256": "1552c73af992dff51dd7406309d9f00a053bedfe186aba44d775610ce48e0980"
+    },
+    {
+      "fold": 5,
+      "fit_n": 496816,
+      "validation_n": 124204,
+      "fit_class_counts_0_1": [
+        421546,
+        75270
+      ],
+      "validation_class_counts_0_1": [
+        105386,
+        18818
+      ],
+      "fit_training_order_sha256": "0d47a010ba6871e29967a81b3ef5d4d85ce3a0a80faf1a0c88b8107420cb4960",
+      "validation_training_order_sha256": "4a069e7c29d61c27f4c78f826c8517de7c075c3a2718a8794edf9671325f1072"
+    }
+  ],
+  "runtime": {
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "versions": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.6.1",
+      "pyarrow": "23.0.1",
+      "cuml-cu12": null,
+      "cuml-cu13": "26.10.0",
+      "cupy-cuda12x": null,
+      "cupy-cuda13x": "14.0.1"
+    },
+    "nvidia_smi": "Fri Nov 27 03:05:06 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n| N/A   39C    P8             13W /   70W |       3MiB /  15360MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n",
+    "cupy_version": "14.0.1",
+    "cuda_runtime_version": 13000,
+    "cuda_driver_version": 13000,
+    "gpu_properties": {
+      "name": "b'Tesla T4'",
+      "totalGlobalMem": 15637086208,
+      "sharedMemPerBlock": 49152,
+      "regsPerBlock": 65536,
+      "warpSize": 32,
+      "maxThreadsPerBlock": 1024,
+      "maxThreadsDim": [
+        1024,
+        1024,
+        64
+      ],
+      "maxGridSize": [
+        2147483647,
+        65535,
+        65535
+      ],
+      "clockRate": 1590000,
+      "totalConstMem": 65536,
+      "major": 7,
+      "minor": 5,
+      "textureAlignment": 512,
+      "texturePitchAlignment": 32,
+      "multiProcessorCount": 40,
+      "kernelExecTimeoutEnabled": 0,
+      "integrated": 0,
+      "canMapHostMemory": 1,
+      "computeMode": 0,
+      "maxTexture1D": 131072,
+      "maxTexture2D": [
+        131072,
+        65536
+      ],
+      "maxTexture3D": [
+        16384,
+        16384,
+        16384
+      ],
+      "concurrentKernels": 1,
+      "ECCEnabled": 1,
+      "pciBusID": 0,
+      "pciDeviceID": 4,
+      "pciDomainID": 0,
+      "tccDriver": 0,
+      "memoryClockRate": 5001000,
+      "memoryBusWidth": 256,
+      "l2CacheSize": 4194304,
+      "maxThreadsPerMultiProcessor": 1024,
+      "isMultiGpuBoard": 0,
+      "cooperativeLaunch": 1,
+      "cooperativeMultiDeviceLaunch": false,
+      "maxTexture1DMipmap": 32768,
+      "maxTexture1DLayered": [
+        32768,
+        2048
+      ],
+      "maxTexture2DMipmap": [
+        32768,
+        32768
+      ],
+      "maxTexture2DLinear": [
+        131072,
+        65000,
+        2097120
+      ],
+      "maxTexture2DLayered": [
+        32768,
+        32768,
+        2048
+      ],
+      "maxTexture2DGather": [
+        32768,
+        32768
+      ],
+      "maxTexture3DAlt": [
+        8192,
+        8192,
+        32768
+      ],
+      "maxTextureCubemap": 32768,
+      "maxTextureCubemapLayered": [
+        32768,
+        2046
+      ],
+      "maxSurface1D": 32768,
+      "maxSurface1DLayered": [
+        32768,
+        2048
+      ],
+      "maxSurface2D": [
+        131072,
+        65536
+      ],
+      "maxSurface2DLayered": [
+        32768,
+        32768,
+        2048
+      ],
+      "maxSurface3D": [
+        16384,
+        16384,
+        16384
+      ],
+      "maxSurfaceCubemap": 32768,
+      "maxSurfaceCubemapLayered": [
+        32768,
+        2046
+      ],
+      "surfaceAlignment": 512,
+      "asyncEngineCount": 3,
+      "unifiedAddressing": 1,
+      "streamPrioritiesSupported": 1,
+      "globalL1CacheSupported": 1,
+      "localL1CacheSupported": 1,
+      "sharedMemPerMultiprocessor": 65536,
+      "regsPerMultiprocessor": 65536,
+      "managedMemory": 1,
+      "multiGpuBoardGroupID": 0,
+      "hostNativeAtomicSupported": 0,
+      "pageableMemoryAccess": 0,
+      "concurrentManagedAccess": 1,
+      "computePreemptionSupported": 1,
+      "canUseHostPointerForRegisteredMem": 1,
+      "sharedMemPerBlockOptin": 65536,
+      "pageableMemoryAccessUsesHostPageTables": 0,
+      "directManagedMemAccessFromHost": 0,
+      "uuid": "b\"\\x83\\xe8\\x91\\x06\\xed'\\x07/\\xcew\\xb7oG\\xd2\\x92z\"",
+      "luid": "b''",
+      "luidDeviceNodeMask": 0,
+      "persistingL2CacheMaxSize": 0,
+      "maxBlocksPerMultiProcessor": 16,
+      "accessPolicyMaxWindowSize": 0,
+      "reservedSharedMemPerBlock": 0,
+      "deviceOverlap": 1,
+      "maxTexture1DLinear": 268435456,
+      "singleToDoublePrecisionPerfRatio": 32
+    },
+    "threads": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null
+    }
+  },
+  "preprocessing": {
+    "fit_scope": "fit rows of current fold ONLY",
+    "reused_across_configs_in_same_fold": true,
+    "reason": "All three configs have identical unsupervised preprocessing and PCA variance .99.",
+    "onehot": {
+      "drop": null,
+      "handle_unknown": "ignore",
+      "sparse_output": false
+    },
+    "numeric": [
+      "log10(annual_inc_combined.clip(lower=1))",
+      "StandardScaler()",
+      "PCA(n_components=.99,svd_solver=full,whiten=False)"
+    ],
+    "order": "categorical first, numeric PCA second; ColumnTransformer remainder=drop sparse_threshold=0.0; cast float32"
+  },
+  "model_fixed": {
+    "solver": "qn",
+    "penalty": "l2",
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "penalty_normalized": true,
+    "output_type": "numpy"
+  },
+  "interpretation": [
+    "Weighted scores are not automatically calibrated population default probabilities.",
+    "Exploratory shortlisted development OOF scores; selection optimism and inherited upstream preparation limits remain.",
+    "No calibration, whole-training refit, final fitted model or holdout evaluation.",
+    "No successful-convergence guarantee from n_iter_ or absence of Python warnings. Inspect native logs."
+  ],
+  "export_scope": "Raw positive-class OOF scores only. No labels, threshold/metric tables, curve coordinates or charts.",
+  "resume": "Not supported. Rerun creates an independent new output directory.",
+  "completed_fits": 15,
+  "oof_validation": "exactly once per config/loan; IDs, classes, folds, score range and holdout exclusion passed"
+}
