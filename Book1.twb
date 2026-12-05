@@ -1,0 +1,564 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0912.1023                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='ecdb46a2ee75442877e3f1d9e3fe67e5d02aa8672ab16252f7b11fed90d2344b' _.fcp.WorkbookFingerprinting.true...creator-author-id='ecdb46a2ee75442877e3f1d9e3fe67e5d02aa8672ab16252f7b11fed90d2344b' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='771a570c0430cf1d456c981d344de11a299777d41318aa246d487c75baa912e9' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='771a570c0430cf1d456c981d344de11a299777d41318aa246d487c75baa912e9' original-version='18.1' source-build='2026.2.3 (20262.26.0912.1023)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='tableau_loans' inline='true' name='federated.0i8mhyu008fs1b1eivazb0515zyj' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tableau_loans' name='textscan.0agdtro1xy6kmf1drvku41hj8ebu'>
+            <connection class='textscan' directory='C:/Users/dhruv/OneDrive/Desktop/lending-club' filename='tableau_loans.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0agdtro1xy6kmf1drvku41hj8ebu' name='tableau_loans.csv' table='[tableau_loans#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='outcome' ordinal='0' />
+            <column datatype='integer' name='charged_off' ordinal='1' />
+            <column datatype='date' name='issue_date' ordinal='2' />
+            <column datatype='integer' date-parse-format='yyyy' name='issue_year' ordinal='3' />
+            <column datatype='integer' name='term_months' ordinal='4' />
+            <column datatype='string' name='grade' ordinal='5' />
+            <column datatype='string' name='sub_grade' ordinal='6' />
+            <column datatype='real' name='interest_rate' ordinal='7' />
+            <column datatype='real' name='loan_amount' ordinal='8' />
+            <column datatype='string' name='purpose' ordinal='9' />
+            <column datatype='string' name='home_ownership' ordinal='10' />
+            <column datatype='string' name='employment_length' ordinal='11' />
+            <column datatype='string' name='employment_group' ordinal='12' />
+            <column datatype='string' name='income_verification' ordinal='13' />
+            <column datatype='real' name='annual_income' ordinal='14' />
+            <column datatype='real' name='debt_to_income' ordinal='15' />
+            <column datatype='string' name='debt_to_income_band' ordinal='16' />
+            <column datatype='real' name='fico_score' ordinal='17' />
+            <column datatype='string' name='fico_band' ordinal='18' />
+            <column datatype='string' name='state' ordinal='19' />
+            <column datatype='string' name='zip3' ordinal='20' />
+            <column datatype='real' name='revolving_utilization' ordinal='21' />
+            <column datatype='integer' name='inquiries_6_months' ordinal='22' />
+            <column datatype='integer' name='accounts_opened_24_months' ordinal='23' />
+            <column datatype='integer' name='mortgage_accounts' ordinal='24' />
+            <column datatype='real' name='credit_history_years' ordinal='25' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>outcome</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[outcome]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>outcome</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>charged_off</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[charged_off]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>charged_off</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>issue_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[issue_date]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>issue_date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>issue_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[issue_year]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>issue_year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>term_months</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[term_months]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>term_months</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grade</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[grade]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>grade</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sub_grade</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sub_grade]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>sub_grade</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>interest_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[interest_rate]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>interest_rate</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>loan_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[loan_amount]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>loan_amount</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>purpose</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[purpose]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>purpose</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>home_ownership</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[home_ownership]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>home_ownership</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>employment_length</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[employment_length]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>employment_length</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>employment_group</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[employment_group]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>employment_group</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income_verification</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[income_verification]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>income_verification</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>annual_income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[annual_income]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>annual_income</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>debt_to_income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[debt_to_income]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>debt_to_income</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>debt_to_income_band</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[debt_to_income_band]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>debt_to_income_band</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fico_score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fico_score]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>fico_score</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fico_band</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[fico_band]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>fico_band</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>zip3</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[zip3]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>zip3</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>revolving_utilization</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[revolving_utilization]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>revolving_utilization</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>inquiries_6_months</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[inquiries_6_months]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>inquiries_6_months</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>accounts_opened_24_months</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[accounts_opened_24_months]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>accounts_opened_24_months</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mortgage_accounts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mortgage_accounts]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>mortgage_accounts</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>credit_history_years</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[credit_history_years]</local-name>
+            <parent-name>[tableau_loans.csv]</parent-name>
+            <remote-alias>credit_history_years</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='tableau_loans.csv' datatype='table' name='[__tableau_internal_object_id__].[tableau_loans.csv_4355FFD61E1546D1AB4797D685678CEC]' role='measure' type='quantitative' />
+      <column caption='Accounts Opened 24 Months' datatype='integer' name='[accounts_opened_24_months]' role='measure' type='quantitative' />
+      <column caption='Annual Income' datatype='real' name='[annual_income]' role='measure' type='quantitative' />
+      <column caption='Charged Off' datatype='integer' name='[charged_off]' role='measure' type='quantitative' />
+      <column caption='Credit History Years' datatype='real' name='[credit_history_years]' role='measure' type='quantitative' />
+      <column caption='Debt To Income' datatype='real' name='[debt_to_income]' role='measure' type='quantitative' />
+      <column caption='Debt To Income Band' datatype='string' name='[debt_to_income_band]' role='dimension' type='nominal' />
+      <column caption='Employment Group' datatype='string' name='[employment_group]' role='dimension' type='nominal' />
+      <column caption='Employment Length' datatype='string' name='[employment_length]' role='dimension' type='nominal' />
+      <column caption='Fico Band' datatype='string' name='[fico_band]' role='dimension' type='nominal' />
+      <column caption='Fico Score' datatype='real' name='[fico_score]' role='measure' type='quantitative' />
+      <column caption='Grade' datatype='string' name='[grade]' role='dimension' type='nominal' />
+      <column caption='Home Ownership' datatype='string' name='[home_ownership]' role='dimension' type='nominal' />
+      <column caption='Income Verification' datatype='string' name='[income_verification]' role='dimension' type='nominal' />
+      <column caption='Inquiries 6 Months' datatype='integer' name='[inquiries_6_months]' role='measure' type='quantitative' />
+      <column caption='Interest Rate' datatype='real' name='[interest_rate]' role='measure' type='quantitative' />
+      <column caption='Issue Date' datatype='date' name='[issue_date]' role='dimension' type='ordinal' />
+      <column caption='Issue Year' datatype='integer' name='[issue_year]' role='dimension' type='quantitative' />
+      <column caption='Loan Amount' datatype='real' name='[loan_amount]' role='measure' type='quantitative' />
+      <column caption='Mortgage Accounts' datatype='integer' name='[mortgage_accounts]' role='measure' type='quantitative' />
+      <column caption='Outcome' datatype='string' name='[outcome]' role='dimension' type='nominal' />
+      <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+      <column caption='Revolving Utilization' datatype='real' name='[revolving_utilization]' role='measure' type='quantitative' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Sub Grade' datatype='string' name='[sub_grade]' role='dimension' type='nominal' />
+      <column caption='Term Months' datatype='integer' name='[term_months]' role='measure' type='quantitative' />
+      <column caption='Zip3' datatype='string' default-format='*00000' name='[zip3]' role='dimension' semantic-role='[ZipCode].[Name]' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='tableau_loans.csv' id='tableau_loans.csv_4355FFD61E1546D1AB4797D685678CEC'>
+            <properties context=''>
+              <relation connection='textscan.0agdtro1xy6kmf1drvku41hj8ebu' name='tableau_loans.csv' table='[tableau_loans#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='outcome' ordinal='0' />
+                  <column datatype='integer' name='charged_off' ordinal='1' />
+                  <column datatype='date' name='issue_date' ordinal='2' />
+                  <column datatype='integer' date-parse-format='yyyy' name='issue_year' ordinal='3' />
+                  <column datatype='integer' name='term_months' ordinal='4' />
+                  <column datatype='string' name='grade' ordinal='5' />
+                  <column datatype='string' name='sub_grade' ordinal='6' />
+                  <column datatype='real' name='interest_rate' ordinal='7' />
+                  <column datatype='real' name='loan_amount' ordinal='8' />
+                  <column datatype='string' name='purpose' ordinal='9' />
+                  <column datatype='string' name='home_ownership' ordinal='10' />
+                  <column datatype='string' name='employment_length' ordinal='11' />
+                  <column datatype='string' name='employment_group' ordinal='12' />
+                  <column datatype='string' name='income_verification' ordinal='13' />
+                  <column datatype='real' name='annual_income' ordinal='14' />
+                  <column datatype='real' name='debt_to_income' ordinal='15' />
+                  <column datatype='string' name='debt_to_income_band' ordinal='16' />
+                  <column datatype='real' name='fico_score' ordinal='17' />
+                  <column datatype='string' name='fico_band' ordinal='18' />
+                  <column datatype='string' name='state' ordinal='19' />
+                  <column datatype='string' name='zip3' ordinal='20' />
+                  <column datatype='real' name='revolving_utilization' ordinal='21' />
+                  <column datatype='integer' name='inquiries_6_months' ordinal='22' />
+                  <column datatype='integer' name='accounts_opened_24_months' ordinal='23' />
+                  <column datatype='integer' name='mortgage_accounts' ordinal='24' />
+                  <column datatype='real' name='credit_history_years' ordinal='25' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='tableau_loans' name='federated.0i8mhyu008fs1b1eivazb0515zyj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0i8mhyu008fs1b1eivazb0515zyj'>
+            <column-instance column='[__tableau_internal_object_id__].[tableau_loans.csv_4355FFD61E1546D1AB4797D685678CEC]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:tableau_loans.csv_4355FFD61E1546D1AB4797D685678CEC:qk]' pivot='key' type='quantitative' />
+            <column caption='tableau_loans.csv' datatype='table' name='[__tableau_internal_object_id__].[tableau_loans.csv_4355FFD61E1546D1AB4797D685678CEC]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0i8mhyu008fs1b1eivazb0515zyj].[__tableau_internal_object_id__].[cnt:tableau_loans.csv_4355FFD61E1546D1AB4797D685678CEC:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{F54E12AC-19F3-42A5-8BA3-2E89A11CED65}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{03B96686-671F-48D0-BB09-DE5FE231C07A}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='29' name='Sheet 1' width='84'>
+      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
+      eoSZCQD/AJnVZGn7rA2AAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
