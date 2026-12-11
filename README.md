@@ -1,6 +1,6 @@
 # Who gets charged off? Predicting LendingClub loan charge-off
 
-DATA 230 group project, Fall 2026 · Dhruvin, Diljot Singh, Jabez Williams
+DATA 230 group project, Fall 2026 · Dhruvin Patel, Diljot Singh, Jabez Williams
 
 **Question.** Using only what is known when a loan is issued, can we predict whether it will be charged off, and where does that save a lender money?
 
@@ -12,7 +12,7 @@ DATA 230 group project, Fall 2026 · Dhruvin, Diljot Singh, Jabez Williams
 |---|---|
 | `lending_club_1st_draft.ipynb` | Cleaning, EDA and decision table. Saves `loans_clean.parquet` and the Tableau extract |
 | `log.md`, `decision_log.pdf` | Insights log and the reason for every cleaning decision |
-| `midterm_workbook.twbx`, `midterm.twb`, `Book1.twb` | Tableau dashboard |
+| `midterm_workbook.twbx`, `midterm.twb` | Tableau dashboard ("Dashboard 1"), also the final project's Dashboard 3 |
 | `LendingClub_Mid_Presentation.pptx` | Mid-presentation slides |
 
 ## Final: machine learning and dashboards
@@ -20,9 +20,17 @@ DATA 230 group project, Fall 2026 · Dhruvin, Diljot Singh, Jabez Williams
 Everything is in [`final/`](final/README.md):
 
 - **Model:** logistic regression (PCA, balanced class weights), tuned by GPU grid search. Three settings were kept for three goals: lowest cost, a middle ground, and catching at least 80% of defaults.
+- **Manual experiments (baseline, class weights, cut-offs, C, log income, PCA):** `final/teammate_classification/logistic_regression.ipynb`
 - **Test-set results, feature importance, explanations and the grade benchmark:** `final/notebooks/11_test_explain_benchmark.ipynb`
-- **Dashboard 1 (Streamlit):** `final/teammate_classification/streamlit_dashboard/`
-- **Dashboard 2 (Plotly Dash):** `final/dash_dashboard/`
+- **Technical report (IEEE format):** `LendingClub_Technical_Report.pdf`
+
+### The three dashboards
+
+| Dashboard | Tool | Built and presented by | Location |
+|---|---|---|---|
+| 1. Model comparison: three tuned models, cost by cut-off, ROC / precision–recall, confusion matrix | Streamlit | Diljot Singh | `final/teammate_classification/streamlit_dashboard/` |
+| 2. Loan Risk Explorer: held-out test loans, cut-off slider, purpose / term / grade filters | Plotly Dash | Dhruvin Patel | `final/dash_dashboard/` |
+| 3. Portfolio risk overview: KPIs, state map, charge-off by grade, FICO × DTI, purpose | Tableau | Jabez Williams | `midterm.twb`, `midterm_workbook.twbx` ("Dashboard 1") |
 - **GPU vs CPU EDA (RAPIDS cuDF vs pandas, Colab):** `final/notebooks/12_gpu_vs_cpu_eda_colab.ipynb`
 - **ML figures:** `figures/ml/`
 
