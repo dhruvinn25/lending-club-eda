@@ -30,4 +30,4 @@ This is the dashboard's KPI card (conservative model, default cut-off 0.70, 155,
 - These numbers are the dashboard's own: pick the purpose and term in the Loan Risk Explorer with the cut-off left at 0.70 and the card shows the same value.
 - Cells with fewer than 100 loans (in italics) swing wildly: educational 60-month is just 2 loans.
 
-Full numbers: `final/outputs/saving_by_purpose_term.csv`.
+Full numbers: `final-code and output/outputs/saving_by_purpose_term.csv`.

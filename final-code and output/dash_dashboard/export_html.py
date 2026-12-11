@@ -1,6 +1,6 @@
 """Export the Plotly Dash Loan Risk Explorer as one standalone, interactive HTML file (fig.write_html).
 
-    python final/dash_dashboard/export_html.py
+    python "final-code and output/dash_dashboard/export_html.py"
 
 Writes loan_risk_explorer.html next to this script. It opens in any browser with no Python, no install
 and no server (plotly.js is bundled with include_plotlyjs=True). It uses the same 155,256 held-back test

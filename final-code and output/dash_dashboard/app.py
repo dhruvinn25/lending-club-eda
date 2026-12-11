@@ -1,9 +1,9 @@
 """Dashboard 2 (Plotly Dash): the team's conservative model on the 155,256 held-back test loans.
 
 Who would the model reject, what would that cost, does it beat LendingClub's grade, and why was a loan flagged?
-Reads final/outputs/ written by final/notebooks/11_test_explain_benchmark.ipynb.
+Reads final-code and output/outputs/ written by final-code and output/notebooks/11_test_explain_benchmark.ipynb.
 
-    python final/dash_dashboard/app.py        then open http://127.0.0.1:8050
+    python "final-code and output/dash_dashboard/app.py"        then open http://127.0.0.1:8050
 """
 import json
 from pathlib import Path

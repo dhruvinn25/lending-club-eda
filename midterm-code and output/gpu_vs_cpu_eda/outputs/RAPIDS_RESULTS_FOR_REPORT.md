@@ -1,6 +1,6 @@
 # GPU vs CPU EDA (RAPIDS cuDF vs pandas): results for the report
 
-**What was run.** `final/notebooks/12_gpu_vs_cpu_eda_colab.ipynb` on Google Colab. It ran the project's EDA steps twice with identical logic, once in pandas (CPU) and once in RAPIDS cuDF (GPU), on the full raw LendingClub file: 2,260,701 rows × 151 columns, 1.6 GB CSV.
+**What was run.** `midterm-code and output/gpu_vs_cpu_eda/12_gpu_vs_cpu_eda_colab.ipynb` on Google Colab. It ran the project's EDA steps twice with identical logic, once in pandas (CPU) and once in RAPIDS cuDF (GPU), on the full raw LendingClub file: 2,260,701 rows × 151 columns, 1.6 GB CSV.
 
 **Setup.** Tesla T4 GPU (16 GB), 2 CPU cores, Python 3.13, pandas 2.2.3, cuDF 26.06. CPU time and warm GPU time are the median of 3 runs. "First run" GPU time includes one-off kernel compilation. Loading was timed once per engine.
 

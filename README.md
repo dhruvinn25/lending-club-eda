@@ -1,46 +1,34 @@
-# Who gets charged off? Predicting LendingClub loan charge-off
+# LendingClub: predicting charge-off risk
 
-DATA 230 group project, Fall 2026 · Dhruvin Patel, Diljot Singh, Jabez Williams
+DATA 230 · Fall 2026 · Dhruvin Patel, Diljot Singh, Jabez Williams
 
-**Question.** Using only what is known when a loan is issued, can we predict whether it will be charged off, and where does that save a lender money?
+Cleaning and exploratory analysis of LendingClub accepted loans, followed by logistic-regression experiments, GPU tuning, model explanations and interactive dashboards. The cleaned cohort contains 776,276 completed loans.
 
-**Data.** LendingClub accepted loans, 2007 to 2018 Q4 (Kaggle, “Lending Club” dataset by wordsforthewise): 2,260,701 loans × 151 columns. After cleaning: 776,276 finished loans, 15.2% charged off.
+## Start here
 
-## Part A: cleaning and EDA (mid-presentation)
+- **Read the report:** [IEEE technical report](final-report%20and%20presentation/LendingClub_Technical_Report.pdf).
+- **View the dashboards:** download the HTML files in [Three dashboards](Three%20dashboards), then double-click to open them in a browser. They work offline without Python or a server. GitHub's file preview does not run them.
+- **View Tableau:** open [midterm_workbook.twbx](midterm-code%20and%20output/tableau_dashboard/midterm_workbook.twbx) in Tableau. The workbook's dashboard is named “Dashboard 1”.
 
-| File | What it is |
+## Folder guide
+
+| Folder | Contents |
 |---|---|
-| `lending_club_1st_draft.ipynb` | Cleaning, EDA and decision table. Saves `loans_clean.parquet` and the Tableau extract |
-| `log.md`, `decision_log.pdf` | Insights log and the reason for every cleaning decision |
-| `midterm_workbook.twbx`, `midterm.twb` | Tableau dashboard ("Dashboard 1"), also the final project's Dashboard 3 |
-| `LendingClub_Mid_Presentation.pptx` | Mid-presentation slides |
+| [midterm-code and output](midterm-code%20and%20output) | Cleaning/EDA notebook, Tableau workbooks, and `gpu_vs_cpu_eda/` with the RAPIDS-versus-pandas notebook and saved results. |
+| [midterm-report and presentation](midterm-report%20and%20presentation) | Midterm presentation, insights log (`log.md`) and cleaning decision log (`decision_log.pdf`). |
+| [final-code and output](final-code%20and%20output) | `notebooks/` for modeling; `outputs/` for held-out results and predictions; `ml_vizs_images/` for charts; dashboard source code and development scores. |
+| [final-report and presentation](final-report%20and%20presentation) | Final IEEE report. |
+| [Three dashboards](Three%20dashboards) | Browser-ready HTML copies of the Streamlit model comparison (Diljot Singh) and Plotly Dash Loan Risk Explorer (Dhruvin Patel). The third dashboard is Tableau (Jabez Williams), linked above. |
+| [src](src) | Shared configuration and chart styling. |
 
-## Final: machine learning and dashboards
+## Finding the code
 
-Everything is in [`final/`](final/README.md):
+Within `final-code and output/notebooks/`, follow this order:
+1. `load_clean_data.ipynb` — prepare the model dataset.
+2. `logistic_regression.ipynb` — baseline and manual experiments.
+3. `grid_search_gpu.ipynb` — GPU hyperparameter search.
+4. `11_test_explain_benchmark.ipynb` — held-out evaluation, explanations and comparison with LendingClub grades.
 
-- **Model:** logistic regression (PCA, balanced class weights), tuned by GPU grid search. Three settings were kept for three goals: lowest cost, a middle ground, and catching at least 80% of defaults.
-- **Manual experiments (baseline, class weights, cut-offs, C, log income, PCA):** `final/teammate_classification/logistic_regression.ipynb`
-- **Test-set results, feature importance, explanations and the grade benchmark:** `final/notebooks/11_test_explain_benchmark.ipynb`
-- **Technical report (IEEE format):** `LendingClub_Technical_Report.pdf`
+`final-code and output/teammate_classification/` holds `grid_search_results.csv`, the Streamlit source (`streamlit_dashboard/`), and `classification_oof_scores (for ROC curves)/`. That last folder contains the GPU scoring notebook and five-fold development predictions for all three models, used for ROC/precision–recall curves and threshold comparisons. The Dash source is in `final-code and output/dash_dashboard/`.
 
-### The three dashboards
-
-| Dashboard | Tool | Built and presented by | Location |
-|---|---|---|---|
-| 1. Model comparison: three tuned models, cost by cut-off, ROC / precision–recall, confusion matrix | Streamlit | Diljot Singh | `final/teammate_classification/streamlit_dashboard/` |
-| 2. Loan Risk Explorer: held-out test loans, cut-off slider, purpose / term / grade filters | Plotly Dash | Dhruvin Patel | `final/dash_dashboard/` |
-| 3. Portfolio risk overview: KPIs, state map, charge-off by grade, FICO × DTI, purpose | Tableau | Jabez Williams | `midterm.twb`, `midterm_workbook.twbx` ("Dashboard 1") |
-- **GPU vs CPU EDA (RAPIDS cuDF vs pandas, Colab):** `final/notebooks/12_gpu_vs_cpu_eda_colab.ipynb`
-- **ML figures:** `figures/ml/`
-
-## Run
-
-The raw CSV (`accepted_2007_to_2018Q4.csv`, 1.6 GB) and `loans_clean.parquet` are not in git. Download the CSV from Kaggle into the repo root and run the Part A notebook to create `loans_clean.parquet`. Then, from the repo root:
-
-```bash
-python final/dash_dashboard/app.py                                         # http://127.0.0.1:8050
-python -m streamlit run final/teammate_classification/streamlit_dashboard/app.py   # http://localhost:8501
-```
-
-Requires pandas, pyarrow, scikit-learn, matplotlib, seaborn, plotly, dash and streamlit.
+The raw CSV and cleaned/model input Parquet files are not included. Obtain the raw LendingClub CSV and run the cleaning/preparation notebooks to recreate them; `LC_CLEAN_PARQUET` can point to an existing cleaned file for the final evaluation. Saved outputs and the HTML dashboards can be inspected without retraining.

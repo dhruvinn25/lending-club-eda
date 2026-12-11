@@ -11,7 +11,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FIGURES = ROOT / "figures"
+FIGURES = ROOT / "final-code and output"
 
 
 def _local(key: str) -> str | None:

@@ -1,6 +1,6 @@
 """Export the Streamlit dashboard as one standalone, interactive HTML file (fig.write_html).
 
-    python final/teammate_classification/streamlit_dashboard/export_html.py
+    python "final-code and output/teammate_classification/streamlit_dashboard/export_html.py"
 
 Writes borrower_classification.html next to this script. It opens in any browser with no Python,
 no install and no server (plotly.js is bundled with include_plotlyjs=True). Every chart and number
